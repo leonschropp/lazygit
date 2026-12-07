@@ -260,3 +260,7 @@ for it in `go.mod`/`go.sum` or the module cache (`$GOMODCACHE`); it isn't
 there. When you need to read or change gocui internals (the task manager, the
 event loop, worker/UI-thread dispatch, view rendering), edit `pkg/gocui`
 directly.
+
+## PDF-guided hunk staging
+
+For work on this fork's LaTeX preview, start with the [feature brief and acceptance test](docs-master/dev/PDF_Guided_Hunk_Staging.md).
